@@ -52,6 +52,6 @@ function playGame() {
         console.log("Computer wins the game!");
     } else {
         console.log("It's a draw!");
-    }//end of the game result
+    }//end of the game results
 }
 playGame();//starts the game
